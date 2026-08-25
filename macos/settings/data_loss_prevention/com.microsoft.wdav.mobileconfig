@@ -56,6 +56,24 @@
                     <key>dataLossPrevention</key>
                     <string>enabled</string>
                 </dict>
+                <key>dlp</key>
+                <dict>
+                    <key>accessibility</key>
+                    <dict>
+                        <key>enforcement</key>
+                        <dict>
+                            <key>unallowedBrowserMode</key>
+                            <string>enforce</string>
+                            <key>pasteToBrowserMode</key>
+                            <string>enforce</string>
+                        </dict>
+                        <key>notification</key>
+                        <dict>
+                            <key>customMessage</key>
+                            <string>Microsoft Endpoint DLP will report this device as non-compliant. Additional restrictions will be in effect until Accessibility has been re-enabled for Microsoft Endpoint DLP.</string>
+                        </dict>
+                    </dict>
+                </dict>
             </dict>
         </array>
     </dict>
